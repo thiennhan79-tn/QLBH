@@ -1,0 +1,17 @@
+USE master;
+GO
+
+IF DB_ID(N'QuanLyBanHang') IS NOT NULL
+BEGIN
+    ALTER DATABASE QuanLyBanHang
+    SET SINGLE_USER WITH ROLLBACK IMMEDIATE;
+
+    DROP DATABASE QuanLyBanHang;
+END
+GO
+
+CREATE DATABASE QuanLyBanHang;
+GO
+
+USE QuanLyBanHang;
+GO
